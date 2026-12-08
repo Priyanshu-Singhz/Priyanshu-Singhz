@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn_·_12K%2B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshusingha)
 [![Book](https://img.shields.io/badge/iOS_System_Design_Book-7F5AF0?style=for-the-badge&logo=bookstack&logoColor=white)](https://topmate.io/priyanshu_singh/2068332)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@priyanshusingha)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyyanshusing@gmail.com)
+[![Hire me](https://img.shields.io/badge/Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://www.iampriyanshusingh.in/hire/)
 
 </div>
 
@@ -57,6 +57,6 @@ Writing the code is the easy part. The hard part is keeping an app live: payment
 
 ## 📬 Let's talk
 
-Hiring for iOS, or building something where the app has to stay up? Email **priyyanshusing@gmail.com**, message me on [LinkedIn](https://www.linkedin.com/in/priyanshusingha), or [book a call on Topmate](https://topmate.io/priyanshu_singh).
+Hiring for iOS, or building something where the app has to stay up? Use the [hire page](https://www.iampriyanshusingh.in/hire/), message me on [LinkedIn](https://www.linkedin.com/in/priyanshusingha), or [book a call on Topmate](https://topmate.io/priyanshu_singh).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7f5af0,50:f05138,100:0f0f10&section=footer" alt="" width="100%"/>
