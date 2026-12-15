@@ -35,7 +35,7 @@ Mobile is where I go deepest, so the things people actually touch feel fast and 
 - **AI agents in products:** an AI business assistant (React, TypeScript, FastAPI, PostgreSQL) where LLM agents with tool calling answer questions over a company's data, draft messages and send WhatsApp and email alerts, with a log of what each agent did and why.
 - **Money flows:** escrow wallet, Apple Pay, PayPal, Klarna, Stripe and Razorpay, built so nobody is charged twice or left without what they paid for.
 - **Real-time and offline-first:** WebSocket chat and feeds, offline-first sync and upload queues that never lose or duplicate data.
-- **Mobile at scale:** [Silencio](https://apps.apple.com/us/app/silencio-measure-noise-earn/id6444363412) (4.8★, 2.5M+ contributors in 185+ countries) and a services marketplace live in 23 German cities (4.9★).
+- **Mobile at scale:** a US noise-mapping network with 2.5M+ contributors in 185+ countries (4.8★), and a services marketplace live in 23 German cities (4.9★).
 
 ## 🧰 Open source
 
